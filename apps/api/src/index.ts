@@ -1,6 +1,7 @@
 import { Elysia } from "elysia";
+import { settings } from "./modules/settings";
 
-const app = new Elysia().get("/hello", () => "Hello Elysia").listen(3000);
+const app = new Elysia().use(settings).listen(3000);
 
 export type App = typeof app;
 

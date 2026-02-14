@@ -4,4 +4,5 @@ import type { App } from "@api";
 // @ts-expect-error - Bun monorepo creates duplicate Elysia installations
 const client = treaty<App>("localhost:3000");
 
-client.hello.get();
+const hello = client.hello.get();
+const settings = client.settings.get();

@@ -3,13 +3,22 @@
   "version": "1.0.50",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "bun run --watch src/index.ts"
+    "dev": "bun run --watch src/index.ts",
+    "drizzle:push": "drizzle-kit push"
   },
   "dependencies": {
+    "@libsql/client": "^0.17.0",
+    "@sinclair/typebox": "^0.34.48",
+    "drizzle-orm": "^0.45.1",
+    "drizzle-typebox": "^0.3.3",
     "elysia": "latest"
   },
   "devDependencies": {
-    "bun-types": "latest"
+    "bun-types": "latest",
+    "drizzle-kit": "^0.31.9"
   },
-  "module": "src/index.js"
+  "module": "src/index.js",
+  "overrides": {
+    "@sinclair/typebox": "0.34.48"
+  }
 }
